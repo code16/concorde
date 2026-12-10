@@ -401,16 +401,16 @@
         },
         {
             "name": "code16/ozu-client",
-            "version": "v0.11.3",
+            "version": "v0.11.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/code16/ozu-client.git",
-                "reference": "3a02dbbc71e9b520775889beb5bd75bb50dc365e"
+                "reference": "6c5e2957bb699c72b911d7f35a7ba2d4e77fa6e5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/code16/ozu-client/zipball/3a02dbbc71e9b520775889beb5bd75bb50dc365e",
-                "reference": "3a02dbbc71e9b520775889beb5bd75bb50dc365e",
+                "url": "https://api.github.com/repos/code16/ozu-client/zipball/6c5e2957bb699c72b911d7f35a7ba2d4e77fa6e5",
+                "reference": "6c5e2957bb699c72b911d7f35a7ba2d4e77fa6e5",
                 "shasum": ""
             },
             "require": {
@@ -476,9 +476,9 @@
             ],
             "support": {
                 "issues": "https://github.com/code16/ozu-client/issues",
-                "source": "https://github.com/code16/ozu-client/tree/v0.11.3"
+                "source": "https://github.com/code16/ozu-client/tree/v0.11.4"
             },
-            "time": "2026-12-10T09:19:41+00:00"
+            "time": "2026-12-10T09:42:26+00:00"
         },
         {
             "name": "code16/pint-config",
